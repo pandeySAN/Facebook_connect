@@ -1,0 +1,30 @@
+/* App container */
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+/* Optional surface styling for places not using Tailwind components */
+.surface {
+  background: var(--card);
+  color: var(--card-foreground);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  padding: 1.25rem;
+}
+
+/* Subtle text tone */
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+/* Logo (if used in the header or branding area) */
+.logo {
+  height: 3.5rem;
+  transition: transform 0.25s ease;
+}
+
+.logo:hover {
+  transform: translateY(-2px);
+}
